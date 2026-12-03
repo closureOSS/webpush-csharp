@@ -8,6 +8,12 @@
         "resolved": "7.0.1",
         "contentHash": "Xp+fXvsAvGKJpwKIqi4U0OObiK0O9JigsMSPIAbGIPUpmPls6nQKEeZZyJNe9dpYRDr8QOSAs9vYdVoDCG46RQ=="
       },
+      "Meziantou.Analyzer": {
+        "type": "Direct",
+        "requested": "[3.0.344, )",
+        "resolved": "3.0.344",
+        "contentHash": "SoujFQ4sDV+tx0NzVKq6mfjpguPJHySmylKoSJvh/FlHc38Dd4R43a9kNF1zH8inxtB40pzkbgUuk5Sk2l3PWA=="
+      },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
         "requested": "[11.0.0, )",
@@ -79,6 +85,12 @@
         "requested": "[7.0.1, )",
         "resolved": "7.0.1",
         "contentHash": "Xp+fXvsAvGKJpwKIqi4U0OObiK0O9JigsMSPIAbGIPUpmPls6nQKEeZZyJNe9dpYRDr8QOSAs9vYdVoDCG46RQ=="
+      },
+      "Meziantou.Analyzer": {
+        "type": "Direct",
+        "requested": "[3.0.344, )",
+        "resolved": "3.0.344",
+        "contentHash": "SoujFQ4sDV+tx0NzVKq6mfjpguPJHySmylKoSJvh/FlHc38Dd4R43a9kNF1zH8inxtB40pzkbgUuk5Sk2l3PWA=="
       },
       "Microsoft.Extensions.Logging.Abstractions": {
         "type": "Direct",
