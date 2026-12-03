@@ -36,11 +36,11 @@ jobs:
           cache-dependency-path: '**/packages.lock.json'
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@v4.7.0
+        uses: gittools/actions/gitversion/setup@v5.0.0
 
       - name: Determine Version
         id: meta
-        uses: gittools/actions/gitversion/execute@v4.7.0
+        uses: gittools/actions/gitversion/execute@v5.0.0
 
       - name: Restore dependencies
         run: dotnet restore --locked-mode
