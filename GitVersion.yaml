@@ -1,10 +1,12 @@
+calculation:
+  branches:
+    main:
+      label: beta
+    feature:
+      mode: ContinuousDelivery
+  mode: ContinuousDelivery
+output:
+  assembly-file-versioning-format: "{MajorMinorPatch}.{WeightedPreReleaseNumber}"
+  assembly-informational-format: "{MajorMinorPatch}.{WeightedPreReleaseNumber}"
+  assembly-versioning-format: "{MajorMinorPatch}.{WeightedPreReleaseNumber}"
 workflow: GitHubFlow/v1
-mode: ContinuousDelivery
-branches:
-  main:
-    label: "beta"
-  feature:
-    mode: ContinuousDelivery
-assembly-versioning-format: '{MajorMinorPatch}.{WeightedPreReleaseNumber}'
-assembly-file-versioning-format: '{MajorMinorPatch}.{WeightedPreReleaseNumber}'
-assembly-informational-format: '{MajorMinorPatch}.{WeightedPreReleaseNumber}'
