@@ -34,11 +34,11 @@ jobs:
           cache-dependency-path: '**/packages.lock.json'
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@v4.7.0
+        uses: gittools/actions/gitversion/setup@v5.0.0
 
       - name: Determine Version
         id: meta
-        uses: gittools/actions/gitversion/execute@v4.7.0
+        uses: gittools/actions/gitversion/execute@v5.0.0
 
       - name: Restore dependencies
         run: dotnet restore --locked-mode
@@ -68,5 +68,5 @@ jobs:
           generate_release_notes: true
           target_commitish: ${{ github.sha }}
           draft: false
-          prerelease: ${{ steps.meta.outputs.PreReleaseTag != '' }}
-          make_latest: ${{ steps.meta.outputs.PreReleaseTag == '' }}
+          prerelease: ${{ steps.meta.outputs.PreReleaseLabel != '' }}
+          make_latest: ${{ steps.meta.outputs.PreReleaseLabel == '' }}
