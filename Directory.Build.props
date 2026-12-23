@@ -6,7 +6,7 @@
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="GitVersion.MsBuild" Version="7.0.1">
+        <PackageReference Include="GitVersion.MsBuild" Version="7.0.2">
             <PrivateAssets>All</PrivateAssets>
         </PackageReference>
     </ItemGroup>
